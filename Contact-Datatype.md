@@ -1,4 +1,7 @@
 **Datatype:** A Contact page representing the type of people that will be called
+**Found in:** ./Contact.js
+**Imported in:**
+
 * firstName: {type: String, required: true},
 * lastName: {type: String, required: true},
 * address: {type: String, required: true},
