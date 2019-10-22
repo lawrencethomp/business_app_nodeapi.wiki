@@ -54,7 +54,7 @@ Example: http://localhost:8080/ to get all Contacts. <br/>
 
 ### delete Contact
 ***
-** Endpoint:** */contacts/:id* <br/>
+ **Endpoint:** */contacts/:id* <br/>
  **Action:** Given an ID, deletes a contact via **DELETE** request <br/>
  **Arguments:** <br/>
        **ID:** A string of the desired ID to be deleted <br/>
