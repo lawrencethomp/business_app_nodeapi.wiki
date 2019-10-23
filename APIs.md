@@ -8,14 +8,14 @@ To make calls, add the endpoint to the address. <br/>
 Example: http://localhost:8080/ to get all Contacts. <br/>
 
 ## Contacts
- ### Get Contacts <br/>
+ ### getContacts <br/>
 ***
  **Endpoints:**  */contacts/* <br/>
 **Action:** Returns all contacts via **GET** request <br/>
 **Arguments:** PageNo <br/>
 *(To be added: size of list)* <br/>
 
-### Create Contact <br/> 
+### createContact <br/> 
 ***
     firstName: The first name of the contact. <br/>
     lastName: The last name of the contact. <br/>
@@ -52,14 +52,14 @@ Example: http://localhost:8080/ to get all Contacts. <br/>
 	ID: A string of the desired ID to be retrieved <br/>
 **Returns:** Status 200 with the contact being sent. <br/>
 
-### delete Contact
+### deleteContact
 ***
  **Endpoint:** */contacts/:id* <br/>
  **Action:** Given an ID, deletes a contact via **DELETE** request <br/>
  **Arguments:** <br/>
        **ID:** A string of the desired ID to be deleted <br/>
  **Returns:** Status 200 with the string _Contact was deleted_ <br/>
-### update Contact
+### updateContact
 ***
  **Endpoint:** _/contacts/:id_ <br/>
  **Action:** Given an ID, updates a contact via the **UPDATE** request <br/>
