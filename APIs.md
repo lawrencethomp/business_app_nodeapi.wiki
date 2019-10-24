@@ -74,12 +74,12 @@ Example: http://localhost:8080/ to get all Contacts. <br/>
 **Endpoint:** _/search/_ <br/>
 **Action:** Performs a basic search<br/> 
 **Arguments:** <br/>
-    firstName:
-    lastName:
-    address:
-    phonenumber:
-    email:
-    city:
-    state:
+    firstName:  
+    lastName:     
+    address:  
+    phonenumber: 
+    email: 
+    city: 
+    state: 
     zipcode:
 **Returns:** A list of Contacts based on search conditions.
