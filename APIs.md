@@ -78,8 +78,8 @@ Example: http://localhost:8080/ to get all Contacts. <br/>
     lastName:     
     address:  
     phonenumber: 
-    email: 
-    city: 
-    state: 
-    zipcode:
+    email:  
+    city:  
+    state:  
+    zipcode:  
 **Returns:** A list of Contacts based on search conditions.
