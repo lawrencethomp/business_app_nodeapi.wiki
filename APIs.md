@@ -10,10 +10,10 @@ Example: http://localhost:8080/ to get all Contacts.
 ## Contacts
  ### getContacts 
 ***
- **Endpoints:**  */contacts/* 
-**Action:** Returns all contacts via **GET** request 
-**Arguments:** PageNo 
-*(To be added: size of list)* 
+ **Endpoints:**  */contacts/*  
+**Action:** Returns all contacts via **GET** request  
+**Arguments:** PageNo  
+*(To be added: size of list)*  
 
 ### createContact 
 ***
@@ -38,48 +38,46 @@ Example: http://localhost:8080/ to get all Contacts.
           supportM4A: Level of support for Medicare for All. 
           incomeLevel: How much money does the user make? 
 
-**Action:** Creates a Contact via the **POST** request 
-**Arguments:** 
-            Req: the Request from the application 
-            Res: the Response to be Returns. 
-**Returns:** Status 200 Response that the contact was created.  
-
-### getContact 
-***
-**Endpoint:** */contacts/:id* 
-**Action:** Given an ID, returns an individual contact 
-**Arguments:** 
-	ID: A string of the desired ID to be retrieved 
-**Returns:** Status 200 with the contact being sent. 
-
-### deleteContact
-***
- **Endpoint:** */contacts/:id* 
- **Action:** Given an ID, deletes a contact via **DELETE** request 
- **Arguments:** 
-       **ID:** A string of the desired ID to be deleted 
- **Returns:** Status 200 with the string _Contact was deleted_ 
-### updateContact
-***
- **Endpoint:** _/contacts/:id_ 
- **Action:** Given an ID, updates a contact via the **UPDATE** request 
- **Arguments:** 
-      ID: A string of the desired ID to be updated. 
-
-	
-
-## Search
-### search 
-***
-**Endpoint:** _/search/_ 
-**Action:** Performs a basic search  
+**Action:** Creates a Contact via the **POST** request  
 **Arguments:**  
+            Req: the Request from the application  
+            Res: the Response to be Returns.  
+**Returns:** Status 200 Response that the contact was created.    
+
+### getContact   
+***  
+**Endpoint:** */contacts/:id*  
+**Action:** Given an ID, returns an individual contact  
+**Arguments:**  
+	ID: A string of the desired ID to be retrieved  
+**Returns:** Status 200 with the contact being sent.  
+
+### deleteContact  
+***
+ **Endpoint:** */contacts/:id*  
+ **Action:** Given an ID, deletes a contact via **DELETE** request  
+ **Arguments:**  
+       **ID:** A string of the desired ID to be deleted  
+ **Returns:** Status 200 with the string _Contact was deleted_  
+### updateContact  
+***
+ **Endpoint:** _/contacts/:id_  
+ **Action:** Given an ID, updates a contact via the **UPDATE** request  
+ **Arguments:**  
+      ID: A string of the desired ID to be updated.  
+
+## Search  
+### search  
+***  
+**Endpoint:** _/search/_  
+**Action:** Performs a basic search   
+**Arguments:**   
 >     firstName:  
 >     lastName:     
 >     address:  
->     phonenumber: 
+>     phonenumber:  
 >     email:  
 >     city:  
 >     state:  
 >     zipcode:  
-**Returns:** A list of Contacts based on search conditions.
+**Returns:** A list of Contacts based on search conditions.  
