@@ -7,7 +7,7 @@ All URLs referenced in the documentation use the following
 To make calls, add the endpoint to the address. 
 Example: http://localhost:8080/ to get all Contacts. 
 
-## Contacts
+## [Contacts](https://github.com/lawrencethomp/business_app_nodeapi/blob/master/routes/contactRoutes.js)
  ### getContacts 
 ***
  **Endpoints:**  */contacts/*  
@@ -66,7 +66,7 @@ Example: http://localhost:8080/ to get all Contacts.
  **Arguments:**  
       ID: A string of the desired ID to be updated.  
 
-## Search  
+## [Search](https://github.com/lawrencethomp/business_app_nodeapi/blob/master/routes/searchRoutes.js)  
 ### search  
 ***  
 **Endpoint:** _/search/_  
