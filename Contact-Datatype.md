@@ -1,7 +1,7 @@
 **Datatype:** A Contact page representing the type of people that will be called
 
 **Found in:** 
-- ./Contact.js
+- [./Contact.js](https://github.com/lawrencethomp/business_app_nodeapi/blob/master/Contact.js)
 - ./controllers/SearchController.js
 - ./controllers/ContactContoller.js
 - ./test/seeds/contactSeed.js
